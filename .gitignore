@@ -1,6 +1,5 @@
 .DS_Store
 # file for python-decouple
-.env
 # virtual env
 .venv/
 .idea
@@ -10,9 +9,10 @@
 __pycache__
 .mypy_cache
 html_report
-.vscode
 
 /staticfiles/
 
 # TODO: We should have static files at some remote location with settings.
 /pyconbalkan/core/static/*
+config.bat
+node_modules
